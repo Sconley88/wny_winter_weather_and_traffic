@@ -1,5 +1,7 @@
 # wny_winter_weather_and_traffic
 
+**Status: In progress — data collection & SQL cleaning**
+
 Looking at the effect of WNY winter weather on travel to see how much the snow affects daily commutes.
 
 **Questions:**
